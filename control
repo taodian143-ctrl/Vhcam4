@@ -1,0 +1,9 @@
+Package: com.vcampro.tweak
+Name: VCamPro
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Experimental virtual-camera preview overlay for Dopamine rootless.
+Maintainer: VCamPro
+Author: VCamPro
+Section: Tweaks
+Depends: mobilesubstrate
